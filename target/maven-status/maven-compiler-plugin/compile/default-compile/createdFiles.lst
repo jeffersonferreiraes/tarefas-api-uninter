@@ -1,0 +1,4 @@
+com\jefferson\tarefasapi\TarefasApiApplication.class
+com\jefferson\tarefasapi\controller\TarefaController.class
+com\jefferson\tarefasapi\repository\TarefaRepository.class
+com\jefferson\tarefasapi\model\Tarefa.class
